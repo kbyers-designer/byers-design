@@ -1,0 +1,21 @@
+# Block AI training crawlers. Search engines (Google, Bing) and link-preview
+# bots (facebookexternalhit) are NOT blocked, so search traffic and shared
+# link previews keep working.
+
+User-agent: meta-externalagent
+Disallow: /
+
+User-agent: GPTBot
+Disallow: /
+
+User-agent: ClaudeBot
+Disallow: /
+
+User-agent: Google-Extended
+Disallow: /
+
+User-agent: Applebot-Extended
+Disallow: /
+
+User-agent: PerplexityBot
+Disallow: /
