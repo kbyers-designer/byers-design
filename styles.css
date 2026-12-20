@@ -306,3 +306,7 @@ footer {
   .section { padding: 3rem 1.25rem; }
   .steps li { padding-left: 3.25rem; }
 }
+
+.work-tile{margin:0;overflow:hidden;flex-direction:column}
+.work-tile img{width:100%;height:100%;object-fit:cover;display:block}
+.work-tile figcaption{padding:.65rem .8rem;font-size:.9rem}
