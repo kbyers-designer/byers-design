@@ -310,3 +310,8 @@ footer {
 .work-tile{margin:0;overflow:hidden;flex-direction:column}
 .work-tile img{width:100%;height:100%;object-fit:cover;display:block}
 .work-tile figcaption{padding:.65rem .8rem;font-size:.9rem}
+.work-grid{grid-template-columns:repeat(2,minmax(0,1fr));max-width:880px}
+.work-tile{aspect-ratio:4/3;background:#fff;border-style:solid}
+.work-tile img{height:calc(100% - 2.4rem);object-fit:contain;background:#fff}
+.work-tile figcaption{height:2.4rem;box-sizing:border-box;background:var(--navy);color:#fff;width:100%}
+@media(max-width:640px){.work-grid{grid-template-columns:1fr 1fr;gap:.75rem}.work-tile figcaption{font-size:.75rem;padding:.5rem}}
